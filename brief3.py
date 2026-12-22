@@ -32,8 +32,8 @@ print(resultat[resultat > 3])
 
 # 5. Pour chaque genre, combien d'exemplaires la médiathèque possède-t-elle au total ?
 
-nb_exemplaire = livres.groupby("genre").size()
-print(nb_exemplaire)
+nb_exemplaires = livres.groupby("genre")["nombre_exemplaires"].sum()
+print(nb_exemplaires)
 
 # 6. Quelle est la durée moyenne d'un emprunt (en jours), parmi ceux déjà rendus ?
 
